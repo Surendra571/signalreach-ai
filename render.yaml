@@ -29,4 +29,4 @@ services:
       - key: CLAUDE_MODEL
         value: claude-sonnet-4-20250514
       - key: CORS_ORIGINS
-        sync: false
+        value: https://signalreach-ai.vercel.app,http://localhost:5173,http://127.0.0.1:5173
